@@ -23,24 +23,35 @@ I'm continuously improving my programming fundamentals, Data Structures and Algo
 
 ### 🛠️ Technical Skills
 
-Programming Languages
-- C
-- Python
 
-Database
-- SQL
+## 🛠️ Languages & Technologies
 
-Core Concepts
-- Data Structures and Algorithms
+<p align="left">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+## 🔧 Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
+
+## 📖 Core Concepts
+
+- Data Structures & Algorithms
+- Python Programming
 - Problem Solving
+- Object-Oriented Programming
 - Database Management Systems
 
-Areas of Interest
+## 🎯 Areas Of Interest
+
 - Software Development
 - Backend Development
 - Problem Solving
-
----
 
 ### 🚀 Featured Projects
 
